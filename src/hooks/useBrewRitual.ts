@@ -43,7 +43,9 @@ export function useBrewRitual() {
         }
         setStep(1);
         setIsSteeping(false);
-        runBrewingSequence();
+        window.setTimeout(() => {
+            runBrewingSequence();
+        }, 180);
     }, [runBrewingSequence]);
 
     return {
