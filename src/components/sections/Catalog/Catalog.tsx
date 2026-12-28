@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { SectionIntro } from '../../ui';
 import { useCatalogFilter, useRevealOnScroll } from '../../../hooks';
 import { FilterPills } from './FilterPills';
@@ -18,13 +19,17 @@ export function Catalog({ externalHighlightId, onHighlightConsumed }: CatalogPro
         openProductId,
         toggleAccordion,
         highlightedId,
+        highlightProduct,
     } = useCatalogFilter();
 
-    const effectiveHighlighted = externalHighlightId ?? highlightedId;
+    useEffect(() => {
+        if (externalHighlightId) {
+            highlightProduct(externalHighlightId);
+            onHighlightConsumed();
+        }
+    }, [externalHighlightId, highlightProduct, onHighlightConsumed]);
 
-    if (externalHighlightId) {
-        onHighlightConsumed();
-    }
+    const effectiveHighlighted = externalHighlightId ?? highlightedId;
 
     return (
         <section id="catalog" className={styles.section}>
