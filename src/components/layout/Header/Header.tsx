@@ -1,7 +1,5 @@
-import { Button } from '../../ui';
 import { CONTACTS } from '../../../constants';
 import { NAV_LINKS } from '../../../data';
-import type { Theme } from '../../../hooks';
 import styles from './Header.module.css';
 
 interface HeaderProps {
