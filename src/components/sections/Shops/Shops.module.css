@@ -1,0 +1,154 @@
+.section {
+    padding: 6rem 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    align-items: stretch;
+}
+
+.shopTile {
+    background: var(--bg-card);
+    border-radius: 28px;
+    padding: 1.85rem;
+    border: 1px solid var(--border-hairline);
+    box-shadow: var(--shadow-ambient);
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease,
+        background-color 0.35s ease;
+    position: relative;
+}
+
+.shopTile:hover {
+    transform: translateY(-5px);
+    border-color: var(--ink-forest);
+    box-shadow: 0 24px 48px -14px rgba(44, 76, 59, 0.18);
+}
+
+.shopTopRow {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.15rem;
+}
+
+.shopBrandGroup {
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+}
+
+.logoBox {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 8px 18px -4px rgba(0, 0, 0, 0.12);
+}
+
+.logoOzon {
+    background: #005BFF;
+    color: #FFFFFF;
+}
+
+.logoWb {
+    background: linear-gradient(135deg, #CB11AB 0%, #8E1199 100%);
+    color: #FFFFFF;
+}
+
+.logoWbText {
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: -0.03em;
+}
+
+.logoYm {
+    background: #FFCC00;
+    color: #222222;
+}
+
+.logoKuper {
+    background: #21A038;
+    color: #FFFFFF;
+}
+
+.logoSite {
+    background: #2C4C3B;
+    color: #FAF8F5;
+}
+
+.logoPerekrestok {
+    background: #008A4B;
+    color: #FFFFFF;
+}
+
+.shopTitleWrap {
+    display: flex;
+    flex-direction: column;
+}
+
+.shopTitle {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--ink-forest);
+    line-height: 1.25;
+}
+
+.trustTag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #4A7D60;
+    margin-top: 0.25rem;
+}
+
+.shopNote {
+    font-size: 0.91rem;
+    color: var(--ink-moss);
+    line-height: 1.56;
+    margin-bottom: 1.25rem;
+}
+
+.shopFooterMeta {
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--border-hairline);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.81rem;
+    font-weight: 600;
+    color: var(--ink-forest);
+    white-space: nowrap;
+}
+
+.shopFooterMeta span:first-child {
+    color: var(--ink-soft);
+    font-weight: 500;
+}
+
+:global([data-theme="dark"]) .trustTag {
+    color: #8FC4A6;
+}
+
+@media (min-width: 640px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
