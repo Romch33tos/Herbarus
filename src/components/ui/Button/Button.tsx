@@ -1,5 +1,4 @@
 import type { ButtonHTMLAttributes, AnchorHTMLAttributes, ReactNode } from 'react';
-import styles from './Button.module.css';
 
 type ButtonVariant = 'primary' | 'outline';
 type ButtonSize = 'md' | 'sm';
