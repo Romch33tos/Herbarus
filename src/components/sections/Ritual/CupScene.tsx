@@ -9,7 +9,6 @@ interface CupSceneProps {
 }
 
 const MAX_PULL = 65;
-const THRESHOLD = 25;
 const STRING_DEFAULT = 'M142 134C152 82 222 64 256 78';
 
 function buildStringPath(dy: number): string {
