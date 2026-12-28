@@ -1,0 +1,71 @@
+:root {
+    --bg-cream: #FAF8F5;
+    --bg-sand: #F2EDE4;
+    --bg-card: #FFFFFF;
+    --bg-subtle: #FAF8F5;
+    --header-bg: rgba(250, 248, 245, 0.9);
+
+    --ink-forest: #2C4C3B;
+    --ink-forest-deep: #1D3528;
+    --ink-moss: #4E6357;
+    --ink-soft: #75857C;
+
+    --pastel-mint: #E2EFE8;
+    --pastel-terracotta: #F4E3DC;
+    --pastel-honey: #F7EED8;
+    --pastel-lavender: #EAE4F2;
+    --pastel-berry: #F3E2E6;
+
+    --showcase-mint: linear-gradient(180deg, #E5F1EB 0%, #F4F9F6 100%);
+    --showcase-terracotta: linear-gradient(180deg, #F5E5DE 0%, #FAF3F0 100%);
+    --showcase-honey: linear-gradient(180deg, #F8EFDA 0%, #FCF8EE 100%);
+    --showcase-lavender: linear-gradient(180deg, #ECE6F4 0%, #F7F4FA 100%);
+    --showcase-berry: linear-gradient(180deg, #F4E3E7 0%, #FAF2F4 100%);
+
+    --btn-primary-bg: #2C4C3B;
+    --btn-primary-hover: #1D3528;
+    --btn-primary-text: #FAF8F5;
+    --btn-outline-bg: rgba(255, 255, 255, 0.8);
+    --btn-outline-border: rgba(44, 76, 59, 0.28);
+
+    --border-hairline: rgba(44, 76, 59, 0.11);
+    --shadow-ambient: 0 20px 50px -15px rgba(44, 76, 59, 0.09);
+    --shadow-box: 12px 18px 28px -8px rgba(34, 58, 45, 0.22);
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[data-theme="dark"] {
+    --bg-cream: #131D18;
+    --bg-sand: #192620;
+    --bg-card: #1E2D26;
+    --bg-subtle: #16221C;
+    --header-bg: rgba(19, 29, 24, 0.9);
+
+    --ink-forest: #E8F0EB;
+    --ink-forest-deep: #FFFFFF;
+    --ink-moss: #B4C5BC;
+    --ink-soft: #859B8F;
+
+    --pastel-mint: #253C31;
+    --pastel-terracotta: #3D2E29;
+    --pastel-honey: #3D3524;
+    --pastel-lavender: #322B3D;
+    --pastel-berry: #3D282E;
+
+    --showcase-mint: linear-gradient(180deg, #22372D 0%, #1E2D26 100%);
+    --showcase-terracotta: linear-gradient(180deg, #362824 0%, #1E2D26 100%);
+    --showcase-honey: linear-gradient(180deg, #362F21 0%, #1E2D26 100%);
+    --showcase-lavender: linear-gradient(180deg, #2D2637 0%, #1E2D26 100%);
+    --showcase-berry: linear-gradient(180deg, #362328 0%, #1E2D26 100%);
+
+    --btn-primary-bg: #3E6B53;
+    --btn-primary-hover: #4C8064;
+    --btn-primary-text: #F7FAF8;
+    --btn-outline-bg: rgba(30, 45, 38, 0.85);
+    --btn-outline-border: rgba(232, 240, 235, 0.24);
+
+    --border-hairline: rgba(232, 240, 235, 0.1);
+    --shadow-ambient: 0 22px 50px -15px rgba(0, 0, 0, 0.45);
+    --shadow-box: 12px 18px 28px -8px rgba(0, 0, 0, 0.55);
+}
