@@ -1,4 +1,4 @@
-import { BrandFeature, PredictionItem, StoreItem } from '../types/tea';
+import { PredictionItem } from '../types/tea';
 
 export const PREDICTIONS: PredictionItem[] = [
   {
@@ -40,77 +40,5 @@ export const PREDICTIONS: PredictionItem[] = [
     id: 8,
     text: 'Природа подсказывает верный ритм: делайте каждый шаг спокойно и с удовольствием.',
     recommendedTeaId: 'ivan-tea-meadow',
-  },
-];
-
-export const BRAND_FEATURES: BrandFeature[] = [
-  {
-    number: '01',
-    title: 'Натуральные ингредиенты',
-    description:
-      'Используем только цельные листья чая, сушёные ягоды, лепестки цветов и ароматные травы без искусственных ароматизаторов.',
-  },
-  {
-    number: '02',
-    title: 'Послание на каждом ярлычке',
-    description:
-      'Каждый пакетик-саше дополнен тёплым пожеланием или мудрой мыслью, превращая обычное чаепитие в маленький ритуал.',
-  },
-  {
-    number: '03',
-    title: 'Авторские купажи',
-    description:
-      'Рецептуры создаются титестерами с учётом баланса вкуса, аромата и пользы каждого растительного компонента.',
-  },
-  {
-    number: '04',
-    title: 'Экологичная упаковка',
-    description:
-      'Индивидуальные саше бережно сохраняют свежесть эфирных масел, а картонная упаковка подходит для вторичной переработки.',
-  },
-];
-
-export const STORES: StoreItem[] = [
-  {
-    id: 'ozon',
-    name: 'Ozon',
-    description: 'Полная коллекция вкусов и подарочные наборы с быстрой доставкой',
-    url: 'https://ozon.ru',
-    tag: 'Маркетплейс',
-  },
-  {
-    id: 'wildberries',
-    name: 'Wildberries',
-    description: 'Выгодные наборы из нескольких упаковок для дома и офиса',
-    url: 'https://wildberries.ru',
-    tag: 'Маркетплейс',
-  },
-  {
-    id: 'yandex-market',
-    name: 'Яндекс Маркет',
-    description: 'Доставка по клику от 15 минут и скидки по подписке Плюс',
-    url: 'https://yandex.ru',
-    tag: 'Маркетплейс',
-  },
-  {
-    id: 'vkusvill',
-    name: 'ВкусВилл',
-    description: 'Избранные травяные и ягодные купажи на полках и в онлайн-доставке',
-    url: 'https://vkusvill.ru',
-    tag: 'Супермаркеты',
-  },
-  {
-    id: 'perekrestok',
-    name: 'Перекрёсток',
-    description: 'Популярные вкусы в чайных отделах супермаркетов вашего города',
-    url: 'https://perekrestok.ru',
-    tag: 'Супермаркеты',
-  },
-  {
-    id: 'samokat',
-    name: 'Самокат',
-    description: 'Экспресс-доставка любимого чая к вашему завтраку или вечернему отдыху',
-    url: 'https://samokat.ru',
-    tag: 'Экспресс-доставка',
   },
 ];
