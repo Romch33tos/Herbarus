@@ -238,11 +238,13 @@
     font-weight: 600;
 }
 
+
 @media (min-width: 680px) {
     .productsGrid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
 
 @media (min-width: 768px) {
     .section {
