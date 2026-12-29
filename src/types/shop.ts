@@ -15,4 +15,5 @@ export interface Shop {
     metaLeft: string;
     metaRight: string;
     logoVariant: ShopLogoVariant;
+    logo: string;
 }
