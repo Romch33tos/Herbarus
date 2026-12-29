@@ -12,7 +12,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Нежный, обволакивающий, с мягкой луговой сладостью.',
         brew: '95°C, 5–7 минут (без кофеина)',
         pairing: 'творожная запеканка, мёд, овсяное печенье, вечернее чтение книги.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#E2EFE8"/><path d="M22 62C34 46 46 34 60 18" stroke="#2C4C3B" stroke-width="2" stroke-linecap="round"/><ellipse cx="42" cy="36" rx="11" ry="5.5" transform="rotate(-35 42 36)" fill="#7DA891"/><circle cx="32" cy="50" r="6" fill="#D98270"/><circle cx="50" cy="48" r="5" fill="#F2D16B"/></svg>',
+        image: 'products/spokoystvie-balans.webp',
     },
     {
         id: 'chabrets-myata',
@@ -25,7 +25,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Пряный, свежий, с тёплыми нотками летнего луга.',
         brew: '90–95°C, 4–5 минут',
         pairing: 'горячие тосты с сыром, яблочный пирог, тёмный шоколад.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#F4E3DC"/><path d="M22 60C36 48 48 34 60 20" stroke="#2C4C3B" stroke-width="2" stroke-linecap="round"/><circle cx="48" cy="28" r="5" fill="#B57B87"/><circle cx="38" cy="38" r="5" fill="#B57B87"/><ellipse cx="52" cy="44" rx="10" ry="5" transform="rotate(20 52 44)" fill="#7DA891"/></svg>',
+        image: 'products/chabrets-myata.webp',
     },
     {
         id: 'myata-melissa',
@@ -38,7 +38,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Мягкий сливочно-цветочный с цитрусовой свежестью.',
         brew: '85–90°C, 3–5 минут',
         pairing: 'лёгкие фруктовые десерты, миндальный круассан, мягкие сыры.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#F7EED8"/><path d="M26 54A18 18 0 0 1 56 30" stroke="#E09448" stroke-width="6" stroke-linecap="round"/><ellipse cx="38" cy="34" rx="11" ry="5.5" transform="rotate(-25 38 34)" fill="#7DA891"/><ellipse cx="50" cy="46" rx="10" ry="5" transform="rotate(15 50 46)" fill="#96BCA7"/></svg>',
+        image: 'products/myata-melissa.webp',
     },
     {
         id: 'brusnika-smorodina',
@@ -51,7 +51,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Насыщенный ягодный с лёгкой приятной кислинкой.',
         brew: '90–95°C, 4–6 минут',
         pairing: 'сырники со сметаной, имбирные пряники, ванильный кекс.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#F3E2E6"/><circle cx="38" cy="35" r="7.5" fill="#594366"/><circle cx="52" cy="41" r="6.5" fill="#594366"/><circle cx="42" cy="50" r="6.5" fill="#D15866"/><path d="M24 52C30 42 38 34 48 26" stroke="#2C4C3B" stroke-width="2" stroke-linecap="round"/></svg>',
+        image: 'products/brusnika-smorodina.webp',
     },
     {
         id: 'imbir-myata',
@@ -64,7 +64,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Бодрящий, согревающий и освежающий одновременно.',
         brew: '80–85°C, 3–4 минуты',
         pairing: 'цитрусовые тарты, орехи, сухофрукты, утренний завтрак.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#E2EFE8"/><rect x="30" y="34" width="24" height="15" rx="7.5" transform="rotate(-18 30 34)" fill="#DFBA6E"/><ellipse cx="48" cy="27" rx="11" ry="5" transform="rotate(-35 48 27)" fill="#6E9E84"/></svg>',
+        image: 'products/imbir-myata.webp',
     },
     {
         id: 'lavandoviy-dzen',
@@ -77,7 +77,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Утончённый, расслабляющий, с бархатным цветочным ароматом.',
         brew: '90–95°C, 4–5 минут',
         pairing: 'макаруны, песочное печенье, белый шоколад, лавандовый раф-десерт.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#EAE4F2"/><path d="M24 60L54 20" stroke="#4D7860" stroke-width="2" stroke-linecap="round"/><ellipse cx="50" cy="25" rx="5" ry="7.5" transform="rotate(35 50 25)" fill="#957FB8"/><ellipse cx="42" cy="35" rx="5" ry="7.5" transform="rotate(35 42 35)" fill="#826AA8"/><ellipse cx="34" cy="45" rx="5" ry="7.5" transform="rotate(35 34 45)" fill="#957FB8"/></svg>',
+        image: 'products/lavandoviy-dzen.webp',
     },
     {
         id: 'garmoniya-son',
@@ -90,7 +90,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Тёплый, уютный, яблочно-пряный.',
         brew: '95°C, 6–8 минут (без кофеина)',
         pairing: 'запечённые яблоки с корицей, пастила, тёплое молоко.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#F4E3DC"/><circle cx="42" cy="40" r="12" fill="#DC7664"/><path d="M42 28C42 22 46 18 50 18" stroke="#2C4C3B" stroke-width="2" stroke-linecap="round"/><rect x="26" y="50" width="28" height="5.5" rx="2.75" transform="rotate(-12 26 50)" fill="#A36642"/></svg>',
+        image: 'products/garmoniya-son.webp',
     },
     {
         id: 'romashka-shipovnik',
@@ -103,7 +103,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Бархатистый цветочный настой с медовым оттенком ромашки и лёгкой ягодной нотой.',
         brew: '85–90°C, 4–5 минут',
         pairing: 'медовик, сливочные эклеры, грушевый пирог, свежий инжир.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#F7EED8"/><circle cx="36" cy="36" r="4.5" fill="#E8B84B"/><ellipse cx="36" cy="27" rx="3.2" ry="5.5" fill="#FFFFFF"/><ellipse cx="45" cy="36" rx="5.5" ry="3.2" fill="#FFFFFF"/><ellipse cx="36" cy="45" rx="3.2" ry="5.5" fill="#FFFFFF"/><ellipse cx="27" cy="36" rx="5.5" ry="3.2" fill="#FFFFFF"/><circle cx="51" cy="48" r="6" fill="#D96B52"/></svg>',
+        image: 'products/romashka-shipovnik.webp',
     },
     {
         id: 'classic-ceylon',
@@ -116,7 +116,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Благородный, терпкий, с янтарным настоем и лёгкой медовой нотой.',
         brew: '95°C, 3–5 минут',
         pairing: 'свежие круассаны со сливочным маслом, ягодный конфитюр, сыр бри.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#F7EED8"/><path d="M26 52C26 34 40 22 56 22C56 40 42 52 26 52Z" fill="#769C86"/><path d="M26 52L56 22" stroke="#2C4C3B" stroke-width="2"/></svg>',
+        image: 'products/classic-ceylon.webp',
     },
     {
         id: 'green-china-classic',
@@ -129,7 +129,7 @@ export const PRODUCTS: Product[] = [
         taste: 'Свежий, мягкий, с чистым травянистым ароматом и деликатной сладостью.',
         brew: '80–85°C, 2–3 минуты',
         pairing: 'фисташковый рулет, рисовые десерты моти, свежие ягоды, миндаль.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#E2EFE8"/><path d="M24 54C26 36 38 24 54 24C52 42 40 54 24 54Z" fill="#6E9E84"/><path d="M32 58C38 46 48 38 58 34" stroke="#2C4C3B" stroke-width="2" stroke-linecap="round"/></svg>',
+        image: 'products/green-china-classic.webp',
     },
     {
         id: 'tea-collection-gift',
@@ -142,7 +142,7 @@ export const PRODUCTS: Product[] = [
         taste: '12 разных настроений — от бодрящего имбиря с мятой до нежного лавандового дзена.',
         brew: 'рекомендации указаны на каждом индивидуальном саше',
         pairing: 'тёплые семейные вечера, поздравления близких и уютные чаепития в кругу друзей.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#EAE4F2"/><rect x="24" y="30" width="32" height="24" rx="5" fill="#FCFBF8" stroke="#2C4C3B" stroke-width="2"/><path d="M40 30V54M24 41H56" stroke="#D48472" stroke-width="3"/><path d="M40 30C34 22 28 26 32 30M40 30C46 22 52 26 48 30" stroke="#D48472" stroke-width="2.2"/></svg>',
+        image: 'products/tea-collection-gift.webp',
     },
     {
         id: 'assorti-secret-24',
@@ -155,6 +155,6 @@ export const PRODUCTS: Product[] = [
         taste: 'Четыре натуральных травяных сбора без кофеина для бодрого утра и спокойного вечера.',
         brew: '95°C, 5–7 минут (без кофеина)',
         pairing: 'цветочный мёд, домашняя гранола, запечённые груши и ореховое печенье.',
-        artSvg: '<svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#F3E2E6"/><rect x="25" y="28" width="30" height="26" rx="5" fill="#FCFBF8" stroke="#2C4C3B" stroke-width="2"/><circle cx="34" cy="38" r="3.5" fill="#7DA891"/><circle cx="46" cy="38" r="3.5" fill="#D98270"/><circle cx="34" cy="47" r="3.5" fill="#957FB8"/><circle cx="46" cy="47" r="3.5" fill="#CCA65E"/></svg>',
+        image: 'products/assorti-secret-24.webp',
     },
 ];
