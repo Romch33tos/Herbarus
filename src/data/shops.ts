@@ -10,6 +10,7 @@ export const SHOPS: Shop[] = [
         metaLeft: 'Доставка от 1 дня',
         metaRight: 'Перейти в магазин →',
         logoVariant: 'ozon',
+        logo: 'shops/ozon.svg',
     },
     {
         id: 'wildberries',
@@ -20,6 +21,7 @@ export const SHOPS: Shop[] = [
         metaLeft: 'Пункты выдачи рядом',
         metaRight: 'Перейти в каталог →',
         logoVariant: 'wb',
+        logo: 'shops/wb.svg',
     },
     {
         id: 'yandex-market',
@@ -30,6 +32,7 @@ export const SHOPS: Shop[] = [
         metaLeft: 'Оплата баллами Плюса',
         metaRight: 'Выбрать вкусы →',
         logoVariant: 'ym',
+        logo: 'shops/ym.svg',
     },
     {
         id: 'kuper',
@@ -40,6 +43,7 @@ export const SHOPS: Shop[] = [
         metaLeft: 'Доставка на дом',
         metaRight: 'Заказать сейчас →',
         logoVariant: 'kuper',
+        logo: 'shops/kuper.svg',
     },
     {
         id: 'site',
@@ -50,6 +54,7 @@ export const SHOPS: Shop[] = [
         metaLeft: 'Витрина производителя',
         metaRight: 'Открыть сайт →',
         logoVariant: 'site',
+        logo: 'shops/site.svg',
     },
     {
         id: 'perekrestok',
@@ -60,5 +65,6 @@ export const SHOPS: Shop[] = [
         metaLeft: 'Офлайн и онлайн',
         metaRight: 'Смотреть наличие →',
         logoVariant: 'perekrestok',
+        logo: 'shops/perekrestok.svg',
     },
 ];
