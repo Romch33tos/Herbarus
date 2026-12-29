@@ -26,20 +26,12 @@ export function ProductCard({ product, isOpen, isHighlighted, onToggle }: Produc
         >
             <div className={styles.boxShowcase}>
                 <span className={styles.categoryChip}>{product.categoryName}</span>
-                <div className={styles.herbarus3dBox} aria-hidden="true">
-                    <div className={styles.boxBrandHeader}>
-                        <span className={styles.boxBrandName}>HERBARUS</span>
-                        <span className={styles.boxBrandSub}>с заботой в деталях</span>
-                    </div>
-                    <div
-                        className={styles.boxArtCenter}
-                        dangerouslySetInnerHTML={{ __html: product.artSvg }}
-                    />
-                    <div className={styles.boxFlavorFooter}>
-                        <span className={styles.boxFlavorTitle}>{product.title}</span>
-                        <span className={styles.boxSachetCount}>{product.sachets}</span>
-                    </div>
-                </div>
+                <img
+                    className={styles.productImage}
+                    src={`${import.meta.env.BASE_URL}${product.image}`}
+                    alt={product.title}
+                    loading="lazy"
+                />
             </div>
             <div className={styles.productBody}>
                 <h3 className={styles.productTitle}>{product.title}</h3>
