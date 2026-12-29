@@ -52,42 +52,14 @@
     justify-content: center;
     flex-shrink: 0;
     box-shadow: 0 8px 18px -4px rgba(0, 0, 0, 0.12);
+    background: #FFFFFF;
+    overflow: hidden;
 }
 
-.logoOzon {
-    background: #005BFF;
-    color: #FFFFFF;
-}
-
-.logoWb {
-    background: linear-gradient(135deg, #CB11AB 0%, #8E1199 100%);
-    color: #FFFFFF;
-}
-
-.logoWbText {
-    font-weight: 800;
-    font-size: 1.05rem;
-    letter-spacing: -0.03em;
-}
-
-.logoYm {
-    background: #FFCC00;
-    color: #222222;
-}
-
-.logoKuper {
-    background: #21A038;
-    color: #FFFFFF;
-}
-
-.logoSite {
-    background: #2C4C3B;
-    color: #FAF8F5;
-}
-
-.logoPerekrestok {
-    background: #008A4B;
-    color: #FFFFFF;
+.logoImage {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .shopTitleWrap {

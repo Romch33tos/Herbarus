@@ -20,5 +20,5 @@ export interface Product {
     taste: string;
     brew: string;
     pairing: string;
-    artSvg: string;
+    image: string;
 }

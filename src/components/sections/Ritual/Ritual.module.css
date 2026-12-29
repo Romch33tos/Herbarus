@@ -59,10 +59,17 @@
 
 .cupScene {
     position: relative;
-    width: 330px;
-    height: 285px;
+    width: 100%;
+    max-width: 330px;
+    aspect-ratio: 330 / 285;
     margin: 0 auto 1.15rem;
     user-select: none;
+}
+
+.cupSvg {
+    width: 100%;
+    height: 100%;
+    display: block;
 }
 
 .steamWisp {
@@ -112,8 +119,8 @@
 
 .tagHandle {
     position: absolute;
-    right: 16px;
-    top: 62px;
+    right: 0;
+    top: 20%;
     width: 78px;
     height: 96px;
     cursor: grab;
