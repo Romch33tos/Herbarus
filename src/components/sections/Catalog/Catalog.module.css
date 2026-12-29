@@ -125,116 +125,18 @@
     z-index: 5;
 }
 
-.herbarus3dBox {
-    position: relative;
-    width: 144px;
-    height: 192px;
-    background: #FCFBF8;
-    border-radius: 6px 10px 10px 6px;
-    box-shadow: var(--shadow-box);
-    border: 1px solid rgba(44, 76, 59, 0.14);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 13px 11px 11px;
+.productImage {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
     transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-    transform: perspective(600px) rotateY(-8deg) rotateX(2deg);
+    filter: drop-shadow(8px 12px 18px rgba(34, 58, 45, 0.22));
 }
 
-.herbarus3dBox::before {
-    content: "";
-    position: absolute;
-    top: 2px;
-    right: -13px;
-    width: 13px;
-    height: calc(100% - 4px);
-    background: linear-gradient(180deg, #E8E2D7 0%, #DCD4C6 100%);
-    border-radius: 0 5px 5px 0;
-    transform: skewY(14deg);
-    transform-origin: left;
-    border-right: 1px solid rgba(44, 76, 59, 0.12);
-}
-
-.productCard:hover .herbarus3dBox {
-    transform: perspective(600px) rotateY(-2deg) rotateX(0deg) translateY(-4px);
-}
-
-.boxBrandHeader {
-    text-align: center;
-    border-bottom: 1px solid rgba(44, 76, 59, 0.12);
-    padding-bottom: 5px;
-}
-
-.boxBrandName {
-    font-family: var(--font-serif);
-    font-size: 1.02rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    color: #2C4C3B;
-    display: block;
-}
-
-.boxBrandSub {
-    font-size: 0.55rem;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: #75857C;
-    display: block;
-}
-
-.boxArtCenter {
-    flex-grow: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 5px 0;
-}
-
-.boxArtCenter svg {
-    width: 72px;
-    height: 72px;
-}
-
-.boxFlavorFooter {
-    text-align: center;
-    padding: 6px 5px;
-    border-radius: 6px;
-}
-
-.theme-mint .boxFlavorFooter {
-    background: #E2EFE8;
-}
-
-.theme-terracotta .boxFlavorFooter {
-    background: #F4E3DC;
-}
-
-.theme-honey .boxFlavorFooter {
-    background: #F7EED8;
-}
-
-.theme-lavender .boxFlavorFooter {
-    background: #EAE4F2;
-}
-
-.theme-berry .boxFlavorFooter {
-    background: #F3E2E6;
-}
-
-.boxFlavorTitle {
-    font-family: var(--font-serif);
-    font-size: 0.9rem;
-    font-weight: 700;
-    color: #2C4C3B;
-    line-height: 1.1;
-    display: block;
-}
-
-.boxSachetCount {
-    font-size: 0.57rem;
-    color: #4E6357;
-    margin-top: 2px;
-    display: block;
+.productCard:hover .productImage {
+    transform: translateY(-4px) scale(1.03);
 }
 
 .productBody {
