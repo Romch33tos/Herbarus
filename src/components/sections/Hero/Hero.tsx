@@ -30,7 +30,7 @@ export function Hero() {
                 <div ref={visualRef} className={`${styles.visualCard} fade-up`} aria-hidden="true">
                     <img
                         className={styles.heroImage}
-                        src={`${import.meta.env.BASE_URL}hero/hero-illustration.webp`}
+                        src={`${import.meta.env.BASE_URL}hero/hero-illustration.svg`}
                         alt=""
                         loading="eager"
                     />
