@@ -65,6 +65,7 @@ export function CupScene({ isSteeping, isHidden, onBrew }: CupSceneProps) {
             style={isHidden ? { display: 'none' } : undefined}
         >
             <svg
+                className={styles.cupSvg}
                 width="330"
                 height="285"
                 viewBox="0 0 330 285"
