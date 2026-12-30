@@ -76,7 +76,7 @@ export function Ritual({ onGoToTea }: RitualProps) {
                         <RevealedTag
                             quote={currentQuote}
                             isVisible={isRevealed}
-                            onNext={resetRitual}
+                            onReset={resetRitual}
                             onGoToTea={() => onGoToTea(suggestedTeaId)}
                         />
                     </div>

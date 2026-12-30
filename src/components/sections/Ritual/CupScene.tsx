@@ -47,7 +47,7 @@ export function CupScene({ isSteeping, isHidden, onBrew }: CupSceneProps) {
             if (!isDragging) return;
             setIsDragging(false);
             e.currentTarget.releasePointerCapture(e.pointerId);
-            if (pullDistance >= 0) {
+            if (pullDistance >= 25) {
                 onBrew();
             }
             setPullDistance(0);
@@ -58,6 +58,7 @@ export function CupScene({ isSteeping, isHidden, onBrew }: CupSceneProps) {
     const clampedPull = Math.max(0, Math.min(pullDistance, MAX_PULL));
     const tagTransform = `translateY(${clampedPull}px) rotate(${-clampedPull * 0.12}deg)`;
     const stringPath = clampedPull > 0 ? buildStringPath(clampedPull) : STRING_DEFAULT;
+    const isIdle = !isDragging && clampedPull === 0;
 
     return (
         <div
@@ -266,7 +267,7 @@ export function CupScene({ isSteeping, isHidden, onBrew }: CupSceneProps) {
 
             <button
                 type="button"
-                className={styles.tagHandle}
+                className={`${styles.tagHandle} ${isIdle ? styles.tagIdle : ''}`}
                 style={{ transform: tagTransform }}
                 aria-label="Потянуть за зелёный ярлычок чайного пакетика"
                 onPointerDown={handlePointerDown}
