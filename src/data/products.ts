@@ -146,7 +146,7 @@ export const PRODUCTS: Product[] = [
     },
     {
         id: 'assorti-secret-24',
-        title: 'Подарочное ассорти «Секрет»',
+        title: 'Подарочное ассорти',
         category: 'gifts',
         categoryName: 'Подарочные наборы · 24 саше',
         sachets: '4 травяных купажа по 6 саше',
