@@ -5,11 +5,11 @@ import styles from './Ritual.module.css';
 interface RevealedTagProps {
     quote: LabelQuote;
     isVisible: boolean;
-    onNext: () => void;
+    onReset: () => void;
     onGoToTea: () => void;
 }
 
-export function RevealedTag({ quote, isVisible, onNext, onGoToTea }: RevealedTagProps) {
+export function RevealedTag({ quote, isVisible, onReset, onGoToTea }: RevealedTagProps) {
     return (
         <div className={`${styles.revealedStage} ${isVisible ? styles.visible : ''}`}>
             <div className={styles.bookmarkTag}>
@@ -24,8 +24,8 @@ export function RevealedTag({ quote, isVisible, onNext, onGoToTea }: RevealedTag
             </div>
 
             <div className={styles.ritualControls}>
-                <Button variant="primary" onClick={onNext}>
-                    Получить ещё одно послание
+                <Button variant="primary" onClick={onReset}>
+                    Вернуться
                 </Button>
                 <Button variant="outline" onClick={onGoToTea}>
                     Посмотреть этот купаж
